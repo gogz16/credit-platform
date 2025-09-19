@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/v1/applications
+Content-Type: application/json
+
+{
+  "amount": 300000,
+  "termMonths": 36,
+  "income": 80000,
+  "currentDebt": 10000,
+  "creditScore": 720
+}
+
+###
+GET http://localhost:8080/api/v1/applications/1/status
